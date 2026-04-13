@@ -1,0 +1,5 @@
+env/
+__pychange__/
+*.__pychange__instance/
+.env
+*.db
